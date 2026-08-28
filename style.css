@@ -53,7 +53,7 @@ body.dark-mode {
 #btn.dark-mode {
     background-color: #000;
     color: #fff;
-    padding: 10px;
+    padding: 20px;
     border: 1px solid #fff;
     cursor: pointer;
 }
